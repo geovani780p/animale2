@@ -1,0 +1,290 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #2c3e50;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo para el título "Lista Animes" */
+#navbar_brand {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #2c3e50;
+    letter-spacing: -0.025em;
+}
+
+.gif {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1000;
+    width: 40px;
+    height: auto;
+    opacity: 0.6;
+}
+
+/* Adorno card */
+.card {
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    position: relative;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.table th {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid #e5e7eb;
+    padding: 1rem 0.75rem;
+}
+
+.table td {
+    font-size: 0.875rem;
+    color: #374151;
+    padding: 0.75rem;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+/* Fondo de la tabla */
+.table-hover {
+    background-color: transparent;
+    border-radius: 0;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* Ajustar la fuente en el contenido de la tarjeta */
+.content {
+    color: #374151;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.corner {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+}
+
+.corner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.corner.top-left {
+    top: -10px;
+    left: -10px;
+}
+
+.corner.top-right {
+    top: -10px;
+    right: -10px;
+}
+
+.corner.bottom-left {
+    bottom: -10px;
+    left: -10px;
+}
+
+.corner.bottom-right {
+    bottom: -10px;
+    right: -10px;
+}
+
+.content {
+    text-align: center;
+}
+
+/* Tema del modal */
+/* Estilo minimalista para modal */
+.custom-theme {
+    background: #ffffff;
+    color: #374151;
+    border-radius: 8px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    font-family: 'Inter', sans-serif;
+    border: 1px solid #e5e7eb;
+}
+
+/* Header del modal */
+.custom-theme .modal-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    color: #111827;
+    font-weight: 600;
+    padding: 1.5rem;
+}
+
+/* Footer del modal */
+.custom-theme .modal-footer {
+    background: #f9fafb;
+    border-top: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+}
+
+/* Botón de cerrar */
+.custom-theme .btn-close {
+    background-color: transparent;
+    color: #6b7280;
+    filter: none;
+    opacity: 0.7;
+}
+
+.custom-theme .btn-close:hover {
+    opacity: 1;
+}
+
+/* Estilo de botones */
+.custom-theme .btn-primary {
+    background-color: #3b82f6;
+    border: 1px solid #3b82f6;
+    color: #ffffff;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+}
+
+.custom-theme .btn-primary:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    transform: none;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Input y select con estilo minimalista */
+.custom-theme .form-control,
+.custom-theme .form-select {
+    background-color: #f9fafb;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-theme .form-control:focus,
+.custom-theme .form-select:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    border-color: #3b82f6;
+    background-color: #ffffff;
+}
+
+/* Efectos para cuando el modal está activo */
+.custom-theme .modal-content {
+    animation: fadeInModal 0.4s ease;
+}
+
+/* Animación para el modal */
+@keyframes fadeInModal {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilo de los inputs */
+input.form-control {
+    background-color: #ffffff;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    padding: 0.5rem 0.75rem;
+}
+
+/* Cuando el input está enfocado */
+input.form-control:focus {
+    background-color: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    outline: none;
+}
+
+/* Modificación del texto de los labels */
+label {
+    color: #374151;
+    font-weight: 500;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Estilo del botón */
+button#btn_login {
+    background-color: #3b82f6;
+    color: white;
+    border-radius: 6px;
+    padding: 0.625rem 1.25rem;
+    border: none;
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+button#btn_registro {
+    background-color: #6b7280;
+    color: white;
+    border-radius: 6px;
+    padding: 0.625rem 1.25rem;
+    border: none;
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+button#btn_login:hover {
+    background-color: #2563eb;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+button#btn_registro:hover {
+    background-color: #4b5563;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+a.btn-link-danger:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
+
+/* Estilos adicionales para botones de acción */
+.btn-outline-primary {
+    color: #3b82f6;
+    border-color: #3b82f6;
+    background-color: transparent;
+}
+
+.btn-outline-primary:hover {
+    background-color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+.btn-outline-danger {
+    color: #dc2626;
+    border-color: #dc2626;
+    background-color: transparent;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
